@@ -133,7 +133,7 @@ with col3:
     </div>
     """, unsafe_allow_html=True)
 
-# ---------------- FOOTER ----------------
+
 st.markdown("---")
 
 st.markdown("""
